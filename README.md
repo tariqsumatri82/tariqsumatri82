@@ -1,4 +1,4 @@
-<!-- banner -->
+![Tariq Sumatri — cybersecurity, cloud security and OSINT](assets/banner.jpg)
 
 # Cybersecurity, Cloud Security & OSINT — Tariq Sumatri
 

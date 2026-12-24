@@ -8,6 +8,12 @@ I'm a cybersecurity consultant working across **cloud security, network security
 ![Cisco certified](https://img.shields.io/badge/Cisco-Certified-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Google certified](https://img.shields.io/badge/Google-Certified-4285F4?style=flat-square&logo=google&logoColor=white)
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Security](https://img.shields.io/badge/Security-0B7285?style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=tariqsumatri82&style=flat-square&color=0B7285&label=Profile%20views)
+
 ---
 
 ## Open-source tools
@@ -33,6 +39,17 @@ Live numbers, checked on 2026-12-12 — every one of them is visible on the repo
 - **7 followers** on this profile.
 
 Nothing above is a projection. Where a number is missing, it is because the thing does not exist yet.
+
+---
+
+## GitHub activity
+
+![Tariq's GitHub stats](https://github-readme-stats.vercel.app/api?username=tariqsumatri82&show_icons=true&hide_rank=true&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9&icon_color=39D353)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tariqsumatri82&layout=compact&langs_count=6&bg_color=0D1117&border_color=30363D&title_color=58A6FF&text_color=C9D1D9)
+
+![Contribution snake animation generated from this profile's contribution graph](assets/github-snake-dark.svg)
+
+Both cards count public repositories only. The snake is generated from this profile's contribution graph by [Platane/snk](https://github.com/Platane/snk).
 
 ---
 

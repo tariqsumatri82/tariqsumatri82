@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Tariq Sumatri — self-audit terminal</title>
+  <desc id="bannerDesc">An animated terminal boot sequence. ghaudit runs 7 workflow checks on this account's own GitHub Actions workflows, llmrev runs 12 checks on its own code, and ghostrecon checks the username tariqsumatri82 across 122 platforms: 6 found, 15 unknown, 101 not found. All three tools audit this profile before it ships.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1524"/>
+      <stop offset="0.55" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#0A1A18"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B7285"/>
+      <stop offset="1" stop-color="#39D353"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#58A6FF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-6%" y="-12%" width="112%" height="124%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="termClip">
+      <rect x="50" y="90" width="1180" height="276"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    text { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 21px; }
+    .chrome { font-size: 16px; fill: #8B949E; }
+    .p { fill: #39D353; }
+    .c { fill: #E6EDF3; }
+    .o { fill: #8B949E; }
+    .g { fill: #39D353; font-weight: 700; }
+    .k { fill: #58A6FF; }
+    .line { opacity: 0; animation-duration: 14s; animation-iteration-count: infinite; animation-timing-function: ease-out; animation-fill-mode: both; }
+    .l1 { animation-name: l1; }
+    .l2 { animation-name: l2; }
+    .l3 { animation-name: l3; }
+    .l4 { animation-name: l4; }
+    .l5 { animation-name: l5; }
+    .l6 { animation-name: l6; }
+    .l7 { animation-name: l7; }
+    @keyframes l1 { 0%, 2% { opacity: 0; transform: translateY(7px); } 4.5%, 90% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(0); } }
+    @keyframes l2 { 0%, 7% { opacity: 0; transform: translateY(7px); } 9.5%, 90% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(0); } }
+    @keyframes l3 { 0%, 12% { opacity: 0; transform: translateY(7px); } 14.5%, 90% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(0); } }
+    @keyframes l4 { 0%, 17% { opacity: 0; transform: translateY(7px); } 19.5%, 90% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(0); } }
+    @keyframes l5 { 0%, 22% { opacity: 0; transform: translateY(7px); } 24.5%, 90% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(0); } }
+    @keyframes l6 { 0%, 27% { opacity: 0; transform: translateY(7px); } 29.5%, 90% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(0); } }
+    @keyframes l7 { 0%, 32% { opacity: 0; transform: translateY(7px); } 35%, 90% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(0); } }
+    .cursor { fill: #39D353; animation: blink 1.1s steps(1, end) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    .bar { transform-box: fill-box; transform-origin: left center; transform: scaleX(0); animation: fill 14s linear infinite; }
+    @keyframes fill { 0%, 35% { transform: scaleX(0); } 62%, 90% { transform: scaleX(1); } 94%, 100% { transform: scaleX(0); } }
+    .sweep { animation: sweep 4.6s linear infinite; }
+    @keyframes sweep { 0% { transform: translateY(0); } 100% { transform: translateY(276px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .line, .bar, .sweep, .cursor { animation: none; }
+      .line { opacity: 1; }
+      .bar { transform: scaleX(1); }
+      .sweep { display: none; }
+    }
+  </style>
+
+  <!-- backdrop -->
+  <rect x="0" y="0" width="1280" height="400" fill="url(#bg)"/>
+
+  <!-- terminal window -->
+  <rect x="48" y="32" width="1184" height="336" rx="16" fill="#0D1117" stroke="#0B7285" stroke-width="3" opacity="0.55" filter="url(#glow)"/>
+  <rect x="48" y="32" width="1184" height="336" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+
+  <!-- title bar -->
+  <circle cx="84" cy="64" r="7" fill="#FF5F56"/>
+  <circle cx="110" cy="64" r="7" fill="#FFBD2E"/>
+  <circle cx="136" cy="64" r="7" fill="#27C93F"/>
+  <text class="chrome" x="640" y="70" text-anchor="middle">tariq@ghostrecon: ~/audit</text>
+  <line x1="48" y1="88" x2="1232" y2="88" stroke="#21262D" stroke-width="2"/>
+
+  <!-- scan sweep, clipped to the terminal body -->
+  <g clip-path="url(#termClip)">
+    <rect class="sweep" x="50" y="90" width="1180" height="36" fill="url(#sweep)"/>
+  </g>
+
+  <!-- boot sequence -->
+  <text class="line l1" x="88" y="126"><tspan class="p">tariq@ghostrecon:~$ </tspan><tspan class="c">python3 ghaudit.py --repo .</tspan></text>
+  <text class="line l2" x="104" y="158"><tspan class="g">&#10003; </tspan><tspan class="o">7 checks GHA01&#8211;GHA07 &#183; self-audit passing</tspan></text>
+  <text class="line l3" x="88" y="190"><tspan class="p">tariq@ghostrecon:~$ </tspan><tspan class="c">python3 llmrev.py scan .</tspan></text>
+  <text class="line l4" x="104" y="222"><tspan class="g">&#10003; </tspan><tspan class="o">12 checks R01&#8211;R12 &#183; self-audit passing</tspan></text>
+  <text class="line l5" x="88" y="254"><tspan class="p">tariq@ghostrecon:~$ </tspan><tspan class="c">python3 ghostrecon.py -u tariqsumatri82</tspan></text>
+  <text class="line l6" x="104" y="286"><tspan class="g">&#10003; </tspan><tspan class="o">122 platforms checked &#183; </tspan><tspan class="k">6 found</tspan><tspan class="o"> &#183; 15 unknown &#183; 101 not found</tspan></text>
+  <text class="line l7" x="88" y="318"><tspan class="g">[ ok ]</tspan><tspan class="c"> my tools audited this profile first </tspan><tspan class="cursor">&#9611;</tspan></text>
+
+  <!-- progress bar -->
+  <g transform="translate(88 0)">
+    <rect x="0" y="340" width="1104" height="8" rx="4" fill="#21262D"/>
+    <rect class="bar" x="0" y="340" width="1104" height="8" rx="4" fill="url(#bar)"/>
+  </g>
+</svg>

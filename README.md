@@ -1,4 +1,4 @@
-![Tariq Sumatri — cybersecurity, cloud security and OSINT](assets/banner.jpg)
+![Tariq Sumatri — cybersecurity, cloud security and OSINT: an animated terminal boot sequence where ghaudit, llmrev and ghostrecon audit this profile](assets/banner-terminal.svg)
 
 # Cybersecurity, Cloud Security & OSINT — Tariq Sumatri
 
@@ -25,6 +25,20 @@ I'm a cybersecurity consultant working across **cloud security, network security
 | **[llm-agent-security-review](https://github.com/tariqsumatri82/llm-agent-security-review)** — `llmrev` 0.1.0 | Reviews LLM and agent code against a versioned checklist: 12 checks (R01–R12), from secrets in prompts and unbounded tool permissions to model output reaching a shell. | `python3 llmrev.py scan ./your-app` |
 
 Each repository's README has the full flag list, sample output from a real run, and the rule catalogue. `cybersecurity-roadmap-2026` is a reading path rather than a tool, so it is in the next section.
+
+---
+
+## My tools audit me first
+
+Before anything on this profile ships, the tools run on themselves: `ghaudit` audits this account's own GitHub Actions workflows, `llmrev` reviews its own code, and `ghostrecon` checks my own handle — all three on every push.
+
+[![ghaudit self-audit: passing](https://github.com/tariqsumatri82/gha-security-auditor/actions/workflows/self-audit.yml/badge.svg)](https://github.com/tariqsumatri82/gha-security-auditor/actions/workflows/self-audit.yml) [![llmrev self-audit: passing](https://github.com/tariqsumatri82/llm-agent-security-review/actions/workflows/self-audit.yml/badge.svg)](https://github.com/tariqsumatri82/llm-agent-security-review/actions/workflows/self-audit.yml)
+
+`ghostrecon` on `tariqsumatri82`, read live from [osint/self-check.json](https://github.com/tariqsumatri82/ghostrecon-ai/blob/main/osint/self-check.json):
+
+[![ghostrecon: 122 platforms checked for tariqsumatri82](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftariqsumatri82%2Fghostrecon-ai%2Fmain%2Fosint%2Fself-check.json&query=%24.handles%5B0%5D.checked&label=ghostrecon%20platforms&color=0B7285&style=flat-square)](https://github.com/tariqsumatri82/ghostrecon-ai/blob/main/osint/self-check.json) [![ghostrecon: 6 platforms found for tariqsumatri82](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftariqsumatri82%2Fghostrecon-ai%2Fmain%2Fosint%2Fself-check.json&query=%24.handles%5B0%5D.found&label=ghostrecon%20found&color=39D353&style=flat-square)](https://github.com/tariqsumatri82/ghostrecon-ai/blob/main/osint/self-check.json) [![ghostrecon: 15 platforms unknown for tariqsumatri82](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Ftariqsumatri82%2Fghostrecon-ai%2Fmain%2Fosint%2Fself-check.json&query=%24.handles%5B0%5D.unknown&label=ghostrecon%20unknown&color=D29922&style=flat-square)](https://github.com/tariqsumatri82/ghostrecon-ai/blob/main/osint/self-check.json)
+
+These are the tools' real results on my own accounts, not a demo: 6 of the 122 platforms matched `tariqsumatri82`, and the 15 that answered inconclusively are counted as `unknown` rather than guessed.
 
 ---
 
@@ -73,5 +87,6 @@ Run **[`ghostrecon-ai`](https://github.com/tariqsumatri82/ghostrecon-ai)** — o
 - GitHub — [github.com/tariqsumatri82](https://github.com/tariqsumatri82): issues and pull requests are the fastest route.
 - LinkedIn — [linkedin.com/in/tariqsumatri](https://www.linkedin.com/in/tariqsumatri/): quicker for work enquiries.
 - Company page — [Cybersecurity @ Virtual Traders](https://www.linkedin.com/company/cybersecurity-virtualtraders).
+- Company on GitHub — [github.com/virtualtradrs](https://github.com/virtualtradrs).
 
 Everything published here is free to use under the licence in each repository, and any claim about a project is something you can check in the repository itself.

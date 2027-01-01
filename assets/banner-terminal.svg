@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">Tariq Sumatri — self-audit terminal</title>
-  <desc id="bannerDesc">An animated terminal boot sequence. ghaudit runs 7 workflow checks on this account's own GitHub Actions workflows, llmrev runs 12 checks on its own code, and ghostrecon checks the username tariqsumatri82 across 122 platforms: 6 found, 15 unknown, 101 not found. All three tools audit this profile before it ships.</desc>
+  <desc id="bannerDesc">An animated terminal boot sequence. ghaudit runs 7 workflow checks on this account's own GitHub Actions workflows, llmrev runs 12 checks on its own code, and ghostrecon checks the username tariqsumatri82 across 185 platforms, with the found, unknown and not-found results read live from the weekly self-check. All three tools audit this profile before it ships.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -91,7 +91,7 @@
   <text class="line l3" x="88" y="190"><tspan class="p">tariq@ghostrecon:~$ </tspan><tspan class="c">python3 llmrev.py scan .</tspan></text>
   <text class="line l4" x="104" y="222"><tspan class="g">&#10003; </tspan><tspan class="o">12 checks R01&#8211;R12 &#183; self-audit passing</tspan></text>
   <text class="line l5" x="88" y="254"><tspan class="p">tariq@ghostrecon:~$ </tspan><tspan class="c">python3 ghostrecon.py -u tariqsumatri82</tspan></text>
-  <text class="line l6" x="104" y="286"><tspan class="g">&#10003; </tspan><tspan class="o">122 platforms checked &#183; </tspan><tspan class="k">6 found</tspan><tspan class="o"> &#183; 15 unknown &#183; 101 not found</tspan></text>
+  <text class="line l6" x="104" y="286"><tspan class="g">&#10003; </tspan><tspan class="o">185 platforms checked &#183; </tspan><tspan class="k">results read live below</tspan></text>
   <text class="line l7" x="88" y="318"><tspan class="g">[ ok ]</tspan><tspan class="c"> my tools audited this profile first </tspan><tspan class="cursor">&#9611;</tspan></text>
 
   <!-- progress bar -->
